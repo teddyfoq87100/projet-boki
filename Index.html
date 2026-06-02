@@ -17,343 +17,390 @@
       crossorigin="anonymous"
       referrerpolicy="no-referrer"
     />
-    <link rel="stylesheet" href="./style.css" />
+    <link rel="stylesheet" href="./css/style.css" />
   </head>
   <body>
-    <header>
-      <nav>
-        <img src="images/logo/Booki.png" alt="Logo Booki" />
-        <ul>
-          <li><a href="#hebergements">Hébergements</a></li>
-          <li><a href="#activites">Activités</a></li>
-        </ul>
-      </nav>
-      <h1>Hébergements pour des vacances de rêve</h1>
-      <p>En plein centre-ville ou en pleine nature</p>
+    <div class="main-container">
+      <header class="site-header">
+        <nav class="main-nav">
+          <a href="#" class="logo-link" aria-label="Accueil Booki">
+            <img src="./images/logo/Booki.png" alt="Booki" />
+          </a>
+          <ul>
+            <li><a href="#hebergements">Hébergements</a></li>
+            <li><a href="#activites">Activités</a></li>
+          </ul>
+        </nav>
 
-      <form action="#" method="get" class="search-form">
-        <div class="search-location-icon">
-          <i class="fa-solid fa-location-dot"></i>
+        <div class="intro">
+          <h1>Trouvez votre hébergement pour des vacances de réve</h1>
+          <p>En plein centre-ville ou en pleine nature</p>
         </div>
-        <input
-          type="text"
-          class="search-input"
-          placeholder="Marseille, France"
-          aria-label="Rechercher une ville"
-        />
 
-        <button type="submit" class="search-submit">
-          <span class="submit-text">Rechercher</span>
-          <i class="fa-solid fa-magnifying-glass search-mobile-icon"></i>
-        </button>
-      </form>
-      <div class="filters">
-        <span>Filtres</span>
-        <button class="filter-btn">
-          <i class="fa-solid fa-money-bill-wave"></i>Économique
-        </button>
-        <button class="filter-btn">
-          <i class="fa-solid fa-person"></i>Familial
-        </button>
-        <button class="filter-btn">
-          <i class="fa-solid fa-heart"></i>Romantique
-        </button>
-        <button class="filter-btn">
-          <i class="fa-solid fa-fire"></i>Nos Pépites
-        </button>
-      </div>
-      <div class="search-info">
-        <i class="fa-solid fa-info"></i>
-        <p>Plus de 500 logements sont disponibles dans cette ville</p>
-      </div>
-    </header>
-    <main>
-      <section class="hebergements" id="hebergements">
+        <form action="#" method="get" class="search-form">
+          <div class="search-location-icon">
+            <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+          </div>
+          <input
+            type="text"
+            class="search-input"
+            placeholder="Marseille, France"
+            aria-label="Rechercher une ville"
+          />
+          <button type="submit" class="search-submit">
+            <span class="submit-text">Rechercher</span>
+            <i
+              class="fa-solid fa-magnifying-glass search-mobile-icon"
+              aria-hidden="true"
+            ></i>
+          </button>
+        </form>
+
+        <div class="filters">
+          <h2>Filtres</h2>
+          <button type="button" class="filter-btn">
+            <i class="fa-solid fa-money-bill-wave" aria-hidden="true"></i>
+            Economique
+          </button>
+          <button type="button" class="filter-btn">
+            <i class="fa-solid fa-person" aria-hidden="true"></i>
+            Familial
+          </button>
+          <button type="button" class="filter-btn">
+            <i class="fa-solid fa-heart" aria-hidden="true"></i>
+            Romantique
+          </button>
+          <button type="button" class="filter-btn">
+            <i class="fa-solid fa-fire" aria-hidden="true"></i>
+            Nos pépites
+          </button>
+        </div>
+
+        <div class="search-info">
+          <i class="fa-solid fa-info" aria-hidden="true"></i>
+          <p>Plus de 500 logements sont disponibles dans cette ville</p>
+        </div>
+      </header>
+
+      <main>
         <div class="hebergements-and-populaires">
-          <div class="hebergement-container">
+          <section class="hebergements" id="hebergements">
             <h2 class="section-title">Hébergements à Marseille</h2>
-            <div class="Cartes-hebergements">
-              <div class="hebergements-cards">
-                <img
-                  class="Port"
-                  src="./images/hebergements/fred-kleber.jpg"
-                  alt="Chambre avec lit double"
-                />
-                <h3 class="card-title">Hotel du port</h3>
-                <p class="card-subtitle">
-                  La Nuit à partir 52<strong>€</strong>
-                </p>
-                <div class="card-rating">
-                  <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
-                  <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
-                  <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
-                  <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
-                  <i
-                    class="fa-xs fa-solid fa-star neutral-star"
-                    aria-hidden="true"
-                  ></i>
-                </div>
-              </div>
-              <div class="hebergements-cards">
-                <img
-                  class="Mouettes"
-                  src="./images/hebergements/reisetopia.jpg"
-                  alt="Chambre avec lit double"
-                />
-                <h3 class="card-title">Hotel les mouettes</h3>
-                <p class="card-subtitle">
-                  La Nuit à partir 52<strong>€</strong>
-                </p>
-                <div class="card-rating">
-                  <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
-                  <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
-                  <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
-                  <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
-                  <i
-                    class="fa-xs fa-solid fa-star neutral-star"
-                    aria-hidden="true"
-                  ></i>
-                </div>
-              </div>
-              <div class="hebergements-cards">
-                <img
-                  class="Amina"
-                  src="./images/hebergements/febrian-zakaria.jpg"
-                  alt="Chambre avec lit double"
-                />
-                <h3 class="card-title">Chez Amina</h3>
-                <p class="card-subtitle">
-                  La Nuit à partir 52<strong>€</strong>
-                </p>
-                <div class="card-rating">
-                  <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
-                  <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
-                  <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
-                  <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
-                  <i
-                    class="fa-xs fa-solid fa-star neutral-star"
-                    aria-hidden="true"
-                  ></i>
-                </div>
-              </div>
-              <div class="hebergements-cards">
-                <img
-                  class="Canebiere"
-                  src="./images/hebergements/marcus-loke.jpg"
-                  alt="Chambre avec lit double"
-                />
-                <h3 class="card-title">Auberge la canebiere</h3>
-                <p class="card-subtitle">
-                  La Nuit à partir 52<strong>€</strong>
-                </p>
-                <div class="card-rating">
-                  <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
-                  <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
-                  <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
-                  <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
-                  <i
-                    class="fa-xs fa-solid fa-star neutral-star"
-                    aria-hidden="true"
-                  ></i>
-                </div>
-              </div>
-              <div class="hebergements-cards">
-                <img
-                  class="cestlamer"
-                  src="images/hebergements/annie-spratt.jpg"
-                  alt="chambre tout court"
-                />
-                <h3 class="card-title">Hotel de la Mer</h3>
-                <p class="card-subtitle">
-                  La Nuit à partir 52<strong>€</strong>
-                </p>
-                <div class="card-rating">
-                  <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
-                  <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
-                  <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
-                  <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
-                  <i
-                    class="fa-xs fa-solid fa-star neutral-star"
-                    aria-hidden="true"
-                  ></i>
-                </div>
-              </div>
-              <div class="hebergements-cards">
-                <img
-                  class="Auberge"
-                  src="images/hebergements/nicate-lee.jpg"
-                  alt="Auberge"
-                />
-                <h3 class="card-title">Auberge du Panier</h3>
-                <p class="card-subtitle">
-                  La nuit à partir 23<strong>€</strong>
-                </p>
-                <div class="card-rating">
-                  <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
-                  <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
-                  <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
-                  <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
-                  <i
-                    class="fa-xs fa-solid fa-star neutral-star"
-                    aria-hidden="true"
-                  ></i>
-                </div>
-              </div>
+            <div class="hebergements-cards">
+              <a href="#">
+                <article class="card">
+                  <img
+                    src="./images/hebergements/fred-kleber.jpg"
+                    alt="Chambre de l'hotel du port"
+                  />
+                  <div class="card-content">
+                    <h3 class="card-title">Hotel du port</h3>
+                    <p class="card-subtitle">
+                      Nuit à partir de 52<span class="euro">€</span>
+                    </p>
+                    <div class="card-rating">
+                      <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
+                      <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
+                      <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
+                      <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
+                      <i
+                        class="fa-xs fa-solid fa-star neutral-star"
+                        aria-hidden="true"
+                      ></i>
+                      <span class="sr-only">Note de 4 sur 5</span>
+                    </div>
+                  </div>
+                </article>
+              </a>
+              <a href="#">
+                <article class="card">
+                  <img
+                    src="./images/hebergements/reisetopia.jpg"
+                    alt="Chambre de l'hotel les mouettes"
+                  />
+                  <div class="card-content">
+                    <h3 class="card-title">Hotel Les mouettes</h3>
+                    <p class="card-subtitle">
+                      Nuit à partir de 76<span class="euro">€</span>
+                    </p>
+                    <div class="card-rating">
+                      <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
+                      <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
+                      <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
+                      <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
+                      <i
+                        class="fa-xs fa-solid fa-star neutral-star"
+                        aria-hidden="true"
+                      ></i>
+                      <span class="sr-only">Note de 4 sur 5</span>
+                    </div>
+                  </div>
+                </article>
+              </a>
+              <a href="#">
+                <article class="card">
+                  <img
+                    src="./images/hebergements/febrian-zakaria.jpg"
+                    alt="Chambre de l'hebergement Chez Amina"
+                  />
+                  <div class="card-content">
+                    <h3 class="card-title">Chez Amina</h3>
+                    <p class="card-subtitle">
+                      Nuit à partir de 96<span class="euro">€</span>
+                    </p>
+                    <div class="card-rating">
+                      <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
+                      <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
+                      <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
+                      <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
+                      <i
+                        class="fa-xs fa-solid fa-star neutral-star"
+                        aria-hidden="true"
+                      ></i>
+                      <span class="sr-only">Note de 4 sur 5</span>
+                    </div>
+                  </div>
+                </article>
+              </a>
+              <a href="#">
+                <article class="card">
+                  <img
+                    src="./images/hebergements/marcus-loke.jpg"
+                    alt="Chambre de l'auberge La Canebiere"
+                  />
+                  <div class="card-content">
+                    <h3 class="card-title">Auberge La Canebière</h3>
+                    <p class="card-subtitle">
+                      Nuit à partir de 25<span class="euro">€</span>
+                    </p>
+                    <div class="card-rating">
+                      <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
+                      <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
+                      <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
+                      <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
+                      <i
+                        class="fa-xs fa-solid fa-star neutral-star"
+                        aria-hidden="true"
+                      ></i>
+                      <span class="sr-only">Note de 4 sur 5</span>
+                    </div>
+                  </div>
+                </article>
+              </a>
+              <a href="#">
+                <article class="card">
+                  <img
+                    src="./images/hebergements/annie-spratt.jpg"
+                    alt="Chambre de l'hotel de la mer"
+                  />
+                  <div class="card-content">
+                    <h3 class="card-title">Hotel de la mer</h3>
+                    <p class="card-subtitle">
+                      Nuit à partir de 46<span class="euro">€</span>
+                    </p>
+                    <div class="card-rating">
+                      <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
+                      <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
+                      <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
+                      <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
+                      <i
+                        class="fa-xs fa-solid fa-star neutral-star"
+                        aria-hidden="true"
+                      ></i>
+                      <span class="sr-only">Note de 4 sur 5</span>
+                    </div>
+                  </div>
+                </article>
+              </a>
+              <a href="#">
+                <article class="card">
+                  <img
+                    src="./images/hebergements/nicate-lee.jpg"
+                    alt="Chambre de l'auberge du Panier"
+                  />
+                  <div class="card-content">
+                    <h3 class="card-title">Auberge du Panier</h3>
+                    <p class="card-subtitle">
+                      Nuit à partir de 23<span class="euro">€</span>
+                    </p>
+                    <div class="card-rating">
+                      <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
+                      <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
+                      <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
+                      <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
+                      <i
+                        class="fa-xs fa-solid fa-star neutral-star"
+                        aria-hidden="true"
+                      ></i>
+                      <span class="sr-only">Note de 4 sur 5</span>
+                    </div>
+                  </div>
+                </article>
+              </a>
             </div>
-            <p><strong>Afficher Plus</strong></p>
-          </div>
-          <div class="populaires-container">
-            <h2 class="titre-populaire">Les plus populaires</h2>
-            <div class="populaire-carte-container">
-              <div class="populary-card">
-                <img
-                  class="lesoleil"
-                  src="images/hebergements/emile-guillemot.jpg"
-                  alt="Soleil"
-                />
-                <div class="content-populary-card">
-                  <div>
-                    <h3 class="card-title-populary">
-                      Hotel le soleil du matin
-                    </h3>
-                    <p class="card-subtitle-populary">
-                      la nuit à partir 25<strong>€</strong>
-                    </p>
-                  </div>
-                  <div class="card-rating-populary">
-                    <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
-                    <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
-                    <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
-                    <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
-                    <i
-                      class="fa-xs fa-solid fa-star neutral-star"
-                      aria-hidden="true"
-                    ></i>
-                  </div>
-                </div>
-              </div>
-              <div class="populary-card">
-                <img
-                  class="Coeur"
-                  src="images/hebergements/aw-creative.jpg"
-                  alt="Bois"
-                />
-                <div class="content-populary-card">
-                  <div>
-                    <h3 class="card-title-populary">
-                      Chambre d'hotes au coeur de l'eau
-                    </h3>
-                    <p class="card-subtitle-populary">
-                      la nuit à partir 71<strong>€</strong>
-                    </p>
-                  </div>
-                  <div class="card-rating-populary">
-                    <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
-                    <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
-                    <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
-                    <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
-                    <i
-                      class="fa-xs fa-solid fa-star neutral-star"
-                      aria-hidden="true"
-                    ></i>
-                  </div>
-                </div>
-              </div>
-              <div class="populary-card">
-                <img
-                  class="Blanc"
-                  src="images/hebergements/febrian-zakaria2.jpg"
-                  alt="Bleu"
-                />
-                <div class="content-populary-card">
-                  <div>
-                    <h3 class="card-title-populary">
-                      <strong>Hotel Bleu et Blanc</strong>
-                    </h3>
-                    <p class="card-subtitle-populary">
-                      la nuit à partir 68<strong>€</strong>
-                    </p>
-                  </div>
-                  <div class="card-rating-populary">
-                    <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
-                    <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
-                    <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
-                    <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
-                    <i
-                      class="fa-xs fa-solid fa-star neutral-star"
-                      aria-hidden="true"
-                    ></i>
-                  </div>
-                </div>
-              </div>
+            <a href="#" class="show-more">Afficher plus</a>
+          </section>
+
+          <section class="populaires">
+            <div class="populaires-title">
+              <h2 class="section-title">Les plus populaires</h2>
+              <i class="fa-solid fa-chart-line" aria-hidden="true"></i>
             </div>
-          </div>
+            <div class="populaires-cards">
+              <a href="#">
+                <article class="card">
+                  <img
+                    src="./images/hebergements/emile-guillemot.jpg"
+                    alt="Chambre de l'hotel Le soleil du matin"
+                  />
+                  <div class="card-content">
+                    <div class="card-txt">
+                      <h3 class="card-title">Hotel Le soleil du matin</h3>
+                      <p class="card-subtitle">
+                        Nuit à partir de 128<span class="euro">€</span>
+                      </p>
+                    </div>
+                    <div class="card-rating">
+                      <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
+                      <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
+                      <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
+                      <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
+                      <i
+                        class="fa-xs fa-solid fa-star neutral-star"
+                        aria-hidden="true"
+                      ></i>
+                      <span class="sr-only">Note de 4 sur 5</span>
+                    </div>
+                  </div>
+                </article>
+              </a>
+              <a href="#">
+                <article class="card">
+                  <img
+                    src="./images/hebergements/aw-creative.jpg"
+                    alt="Chambre d'hotes Au coeur de l'eau"
+                  />
+                  <div class="card-content">
+                    <div class="card-txt">
+                      <h3 class="card-title">
+                        Chambres d'hotes Au coeur de l'eau
+                      </h3>
+                      <p class="card-subtitle">
+                        Nuit à partir de 71<span class="euro">€</span>
+                      </p>
+                    </div>
+                    <div class="card-rating">
+                      <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
+                      <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
+                      <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
+                      <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
+                      <i
+                        class="fa-xs fa-solid fa-star neutral-star"
+                        aria-hidden="true"
+                      ></i>
+                      <span class="sr-only">Note de 4 sur 5</span>
+                    </div>
+                  </div>
+                </article>
+              </a>
+              <a href="#">
+                <article class="card">
+                  <img
+                    src="./images/hebergements/febrian-zakaria2.jpg"
+                    alt="Chambre de l'hotel Bleu et Blanc"
+                  />
+                  <div class="card-content">
+                    <div class="card-txt">
+                      <h3 class="card-title">Hotel Bleu et Blanc</h3>
+                      <p class="card-subtitle">
+                        Nuit à partir de 68<span class="euro">€</span>
+                      </p>
+                    </div>
+                    <div class="card-rating">
+                      <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
+                      <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
+                      <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
+                      <i class="fa-xs fa-solid fa-star" aria-hidden="true"></i>
+                      <i
+                        class="fa-xs fa-solid fa-star neutral-star"
+                        aria-hidden="true"
+                      ></i>
+                      <span class="sr-only">Note de 4 sur 5</span>
+                    </div>
+                  </div>
+                </article>
+              </a>
+            </div>
+          </section>
         </div>
-      </section>
-      <section class="activities" id="activites">
-        <h2 class="section-title">Activités à Marseille</h2>
-        <div class="activities-grid">
-          <a href="#" class="activity-card">
-            <img src="images/activites/reno-laithienne.jpg" alt="Vieux Port" />
-            <div class="activity-card-content">
-              <h3>Vieux-Port</h3>
-            </div>
-          </a>
-          <a href="#" class="activity-card">
-            <img
-              src="images/activites/paul-hermann.jpg"
-              alt="Fort de Pomègues"
-            />
-            <div class="activity-card-content">
-              <h3>Fort de Pomègues</h3>
-            </div>
-          </a>
-          <a href="#" class="activity-card">
-            <img
-              src="images/activites/kilyan-sockalingum.jpg"
-              alt="Parc national des Calanques"
-            />
-            <div class="activity-card-content">
-              <h3>Parc national des Calanques</h3>
-            </div>
-          </a>
-          <a href="#" class="activity-card">
-            <img
-              src="images/activites/florian-wehde.jpg"
-              alt="Notre-Dame-de-la-Garde"
-            />
-            <div class="activity-card-content">
-              <h3>Notre-Dame-de-la-Garde</h3>
-            </div>
-          </a>
-        </div>
-      </section>
-    </main>
-    <footer>
-      <article class="Footer-end">
-        <div class="Website-end1">
-          <p><strong>À propos</strong></p>
+
+        <section class="activities" id="activites">
+          <h2 class="section-title">Activit&eacute;s &agrave; Marseille</h2>
+          <div class="activities-grid">
+            <a href="#">
+              <article class="activity-card card">
+                <img
+                  src="./images/activites/reno-laithienne.jpg"
+                  alt="Vue du Vieux-Port de Marseille"
+                />
+                <h3 class="card-title">Vieux-Port</h3>
+              </article>
+            </a>
+            <a href="#">
+              <article class="activity-card card">
+                <img
+                  src="./images/activites/paul-hermann.jpg"
+                  alt="Vue du fort de Pomegues"
+                />
+                <h3 class="card-title">Fort de Pom&egrave;gues</h3>
+              </article>
+            </a>
+            <a href="#">
+              <article class="activity-card card">
+                <img
+                  src="./images/activites/kilyan-sockalingum.jpg"
+                  alt="Vue du parc national des Calanques"
+                />
+                <h3 class="card-title">Parc national des Calanques</h3>
+              </article>
+            </a>
+            <a href="#">
+              <article class="activity-card card">
+                <img
+                  src="./images/activites/florian-wehde.jpg"
+                  alt="Vue de Notre-Dame-de-la-Garde"
+                />
+                <h3 class="card-title">Notre-Dame-de-la-Garde</h3>
+              </article>
+            </a>
+          </div>
+        </section>
+      </main>
+
+      <footer>
+        <div class="footer-column">
+          <h2>&Agrave; propos</h2>
           <ul>
             <li><a href="#">Fonctionnement du site</a></li>
-            <li><a href="#">Conditions Générales</a></li>
-            <li><a href="#">Données et Confidentialité</a></li>
+            <li><a href="#">Conditions g&eacute;n&eacute;rales</a></li>
+            <li><a href="#">Donn&eacute;es et confidentialit&eacute;</a></li>
           </ul>
         </div>
-        <div class="Website-end2">
-          <p><strong>Nos Hébergements</strong></p>
+        <div class="footer-column">
+          <h2>Nos h&eacute;bergements</h2>
           <ul>
-            <li><a href="#">Charte Qualité</a></li>
-            <li><a href="#">Proposer Votre Hotel</a></li>
+            <li><a href="#">Charte qualit&eacute;</a></li>
+            <li><a href="#">Proposer votre h&ocirc;tel</a></li>
           </ul>
         </div>
-        <div class="Website-end3">
-          <p><strong>Assistance</strong></p>
+        <div class="footer-column">
+          <h2>Assistance</h2>
           <ul>
             <li><a href="#">Centre d'aide</a></li>
-            <li><a href="#">Nous Contacter</a></li>
+            <li><a href="#">Nous contacter</a></li>
           </ul>
         </div>
-      </article>
-    </footer>
+      </footer>
+    </div>
   </body>
 </html>
